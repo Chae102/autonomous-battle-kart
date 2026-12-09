@@ -1,0 +1,7 @@
+# 비밀 값 (예시 파일 *.example.* 만 올림)
+secrets.h
+arena_secrets.py
+
+# Python
+__pycache__/
+*.pyc
